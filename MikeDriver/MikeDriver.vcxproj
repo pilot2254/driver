@@ -86,12 +86,7 @@
       <FileDigestAlgorithm>sha256</FileDigestAlgorithm>
     </DriverSign>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <Inf Include="MikeDriver.inf" />
-  </ItemGroup>
-  <ItemGroup>
-    <FilesToPackage Include="$(TargetPath)" />
-  </ItemGroup>
+  <!-- no inf file because this driver is manually mapped by kdmapper you idiot -->
   <ItemGroup>
     <ClCompile Include="main.cpp" />
   </ItemGroup>
