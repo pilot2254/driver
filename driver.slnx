@@ -6,9 +6,6 @@
   <Project Path="km/km.vcxproj">
     <Deploy />
   </Project>
-  <Project Path="MikeDriver/MikeDriver.vcxproj">
-    <Deploy />
-  </Project>
   <Project Path="um/um.vcxproj" Id="8fe68320-5bc5-4710-b82d-b3a76a23068c">
     <Platform Project="x64" />
   </Project>
