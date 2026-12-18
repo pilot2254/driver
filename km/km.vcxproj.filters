@@ -19,7 +19,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <Inf Include="MikeDriver.inf">
+    <Inf Include="km.inf">
       <Filter>Driver Files</Filter>
     </Inf>
   </ItemGroup>

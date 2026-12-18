@@ -2,7 +2,7 @@
 
 //https://github.com/TheCruZ/kdmapper/blob/master/HelloWorld/main.cpp
 
-extern "C" NTSTATUS DriverEntry(_In_ PDRIVER_OBJECT  kdmapperParam1, _In_ PUNICODE_STRING kdmapperParam2)
+extern "C" NTSTATUS DriverEntry(_In_ PDRIVER_OBJECT kdmapperParam1, _In_ PUNICODE_STRING kdmapperParam2)
 {
     UNREFERENCED_PARAMETER(kdmapperParam1);
     UNREFERENCED_PARAMETER(kdmapperParam2);
